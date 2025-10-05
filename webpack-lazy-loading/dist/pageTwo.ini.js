@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk=self.webpackChunk||[]).push([["pageTwo"],{459:(e,n,t)=>{var a=t(243),c=t.n(a);let p=document.createElement("h1");p.innerText=c().join(["Page","2"]," "),document.body.append(p)}},e=>{e(e.s=459)}]);

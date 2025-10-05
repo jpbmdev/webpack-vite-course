@@ -1,0 +1,1 @@
+(()=>{"use strict";const e="this_is_a_shared_file";console.log(e),console.log(e),console.log("my_side_effect_demo"),function(){let e=document.createElement("h1");e.innerText="inner text from info.j wee",document.body.append(e)}(),console.log(e)})();

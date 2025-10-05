@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk=self.webpackChunk||[]).push([["click_js"],{377:(e,n,c)=>{c.r(n),c.d(n,{default:()=>o});var t=c(243),d=c.n(t);function o(){console.log("executed");let e=document.createElement("p");e.innerText=d().join(["on-demand","codes"]," "),document.body.append(e)}}}]);

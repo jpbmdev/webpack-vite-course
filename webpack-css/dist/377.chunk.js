@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk=self.webpackChunk||[]).push([[377],{377:(e,t,n)=>{function c(){if(document.getElementById(notice))return;let e=document.createElement("p");e.setAttribute("id","notice"),e.innerText="created by link.js",document.body.append(e)}n.r(t),n.d(t,{default:()=>c})}}]);
