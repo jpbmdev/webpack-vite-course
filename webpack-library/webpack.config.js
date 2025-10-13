@@ -16,4 +16,7 @@ module.exports = {
       //export: ["product", "spec", "engine", "fuel"],
     },
   },
+  externals: {
+    jquery: "$",
+  },
 };
