@@ -1,3 +1,5 @@
+import('apple')
+
 let elem = document.createElement("p");
 elem.innerHTML = "<b>LOCAL PKG<b>";
 document.body.append(elem);

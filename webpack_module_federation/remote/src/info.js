@@ -1,1 +1,3 @@
-export default "inner text from REMOTE pkg";
+import msg from "apple";
+
+export default "REMOTE pkg: " + msg;

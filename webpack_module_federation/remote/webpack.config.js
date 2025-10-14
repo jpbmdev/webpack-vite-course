@@ -22,6 +22,7 @@ module.exports = {
         "./createElem": "./createElem.js",
         "./entry": "./entry.js",
       },
+      shared: ["apple"],
     }),
   ],
 };
