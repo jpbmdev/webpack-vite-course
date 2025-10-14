@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk=self.webpackChunk||[]).push([[161],{161:(e,s,t)=>{t.r(s),t.d(s,{default:()=>k});const k="inner text from REMOTE pkg"}}]);

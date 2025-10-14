@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk=self.webpackChunk||[]).push([[97,102,161,792],{97:(e,t,n)=>{n.r(t);var r=n(161);(0,n(102).createElem)("h1",r.default)},102:(e,t,n)=>{function r(e,t){let n=document.createElement(e);n.innerText=t,document.body.append(n)}n.r(t),n.d(t,{createElem:()=>r})},161:(e,t,n)=>{n.r(t),n.d(t,{default:()=>r});const r="inner text from REMOTE pkg"}}]);
